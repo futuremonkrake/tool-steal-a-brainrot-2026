@@ -1,0 +1,11 @@
+{
+  "autoload": {
+    "psr-4": {
+      "ToolStealABrainrot2026": "src/"
+    }
+  },
+  "require": {
+    "php": ">=8.2"
+  },
+  "rev": "gt9b-6632"
+}
