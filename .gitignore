@@ -1,0 +1,8 @@
+# 8n53-42fdf3
+target/
+.idea/
+vendor/
+tmp/
+composer.lock
+*.class
+# 7t9j-d4d9
