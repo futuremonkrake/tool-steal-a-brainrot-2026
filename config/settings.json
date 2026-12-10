@@ -1,0 +1,15 @@
+{
+  "build": "8n53-42fdf3",
+  "stack": [
+    "bash",
+    "php",
+    "java"
+  ],
+  "flags": {
+    "core": false,
+    "utils": true,
+    "misc": false
+  },
+  "revision": 486,
+  "rev": "7hjp-c016"
+}
